@@ -5,7 +5,7 @@
 
 # MountainCar-v0 con Q-Learning tabular y DQN
 
-[![CI](https://github.com/leonarsomo/mountain_car/actions/workflows/ci.yml/badge.svg)](https://github.com/leonarsomo/mountain_car/actions/workflows/ci.yml)
+[![CI](https://github.com/leonar-socarras/mountain_car/actions/workflows/ci.yml/badge.svg)](https://github.com/leonar-socarras/mountain_car/actions/workflows/ci.yml)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](.python-version)
 [![Licencia Apache 2.0](https://img.shields.io/badge/licencia-Apache%202.0-green.svg)](LICENSE)
 [![Citar este trabajo](https://img.shields.io/badge/citar-CITATION.cff-orange.svg)](CITATION.cff)
@@ -80,7 +80,7 @@ Dos consecuencias gobiernan todo lo que sigue. La primera: como cada paso cuesta
 Requisitos: Python 3.11 y [uv](https://docs.astral.sh/uv/). No hace falta GPU.
 
 ```bash
-git clone https://github.com/leonarsomo/mountain_car.git
+git clone https://github.com/leonar-socarras/mountain_car.git
 cd mountain_car
 uv sync
 ```
@@ -319,7 +319,7 @@ Como equipo, utilizamos asistentes de IA como apoyo para la estructuración y pr
 
 GitHub muestra el botón "Cite this repository" a partir de `CITATION.cff`. En APA 7:
 
-Socarrás Molina, L., Serrano Cifuentes, J. J., Joya Miranda, B., Lizano Alvarado, G. A., & Aranzazu Medina, B. J. (2026). *MountainCar-v0 con Q-Learning tabular y DQN: exploración persistente en un entorno de recompensa plana* (Versión 1.1.0) [Software]. GitHub. https://github.com/leonarsomo/mountain_car
+Socarrás Molina, L., Serrano Cifuentes, J. J., Joya Miranda, B., Lizano Alvarado, G. A., & Aranzazu Medina, B. J. (2026). *MountainCar-v0 con Q-Learning tabular y DQN: exploración persistente en un entorno de recompensa plana* (Versión 1.1.0) [Software]. GitHub. https://github.com/leonar-socarras/mountain_car
 
 ```bibtex
 @software{socarras2026mountaincar,
@@ -327,7 +327,7 @@ Socarrás Molina, L., Serrano Cifuentes, J. J., Joya Miranda, B., Lizano Alvarad
   title   = {MountainCar-v0 con Q-Learning tabular y DQN: exploraci{\'o}n persistente en un entorno de recompensa plana},
   year    = {2026},
   version = {1.1.0},
-  url     = {https://github.com/leonarsomo/mountain_car}
+  url     = {https://github.com/leonar-socarras/mountain_car}
 }
 ```
 
